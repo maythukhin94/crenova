@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!--bootstrap cdn css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!--bootstrap icon cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!--google fonts cdn-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!--external style sheet-->
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="shortcut icon"
+      href="images/photo_2025-12-03_23-31-16.jpg"
+      type="images/x-icon"
+    />
+
+    <title>CreNova Academy</title>
+  </head>
+
+  <body>
+    <!--nav bar-->
+    <nav class="navbar navbar-expand-lg bg-navbar">
+      <div class="container-fluid">
+        <!--brand-->
+        <a class="navbar-brand text-warning" href="index.html"
+          >CreNova Academy</a
+        >
+
+        <!--toggler icon-->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02"
+          aria-controls="navbarTogglerDemo02"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <!--menu-->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link text-warning"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning active" href="#">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="about-us.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-warning" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <!--search form-->
+          <form class="d-flex" role="search">
+            <div class="input-group">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Search Courses"
+              />
+              <button class="btn btn-warning" id="basic-addon2">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- Feature course -->
+    <section id="Feature-courses">
+      <div class="container">
+        <h1>Feature Courses</h1>
+        <div class="row">
+          <div class="col-md-4 mt-2">
+            <div class="card">
+              <img
+                src="images/edited-feature-course-1.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Frontend Development Fundamentals</h5>
+                <p class="card-text">
+                  Learn HTML, CSS, and JavaScript basics and a popular frontend
+                  library to create engaging web interfaces with responsive
+                  design.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mt-2">
+            <div class="card">
+              <img
+                src="images/edited-course-2.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Backend Development with Laravel</h5>
+                <p class="card-text">
+                  Explore server-side programming with PHP and Laravel
+                  framework, covering RESTful API design, database interaction,
+                  and authentication.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mt-2">
+            <div class="card">
+              <img
+                src="images/edited-course-3.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">
+                  Full-Stack Development Capstone Project
+                </h5>
+                <p class="card-text">
+                  Apply frontend and backend skills to build and deploy a
+                  complete web application in a collaborative team setting.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-stack web development courses -->
+    <section id="full-stack-web-development-courses">
+      <div class="container">
+        <h1>Full-Stack Web Development Courses</h1>
+        <div class="row">
+          <div class="col-md-4 mt-2">
+            <div class="card">
+              <img
+                src="images/edited-course-1.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Web Development Fundamentals</h5>
+                <p class="card-text"></p>
+                <h6 class="h6 mb-2">Outlines</h6>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  HTML and CSS Basics
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Introduction to JavaScript
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Responsive Web Design
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Introduction to Git and Version Control
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Introduction to Bootstrap
+                </div>
+                <a href="#" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mt-2">
+            <div class="card">
+              <img
+                src="images/edited-course-2.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Frontend Development with React JS</h5>
+                <p class="card-text"></p>
+                <h6 class="h6 mb-2">Outlines</h6>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Introduction to React
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  State and Props
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Handling Events and Forms
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  React Router
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Managing Application State with Redux
+                </div>
+                <a href="#" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mt-2">
+            <div class="card">
+              <img
+                src="images/edited-course-3.jpg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Backend Development with Laravel</h5>
+                <p class="card-text"></p>
+                <h6 class="h6 mb-2">Outlines</h6>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Introduction to PHP
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Introduction to Laravel
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Database Interaction with Eloquent
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  RESTful API Development
+                </div>
+                <div class="outlines">
+                  <i class="bi bi-joystick"></i>
+                  Advanced Laravel Features
+                </div>
+
+                <a href="#" class="btn btn-primary">Enroll</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer section  -->
+    <footer class="bg-light py-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 text-center text-md-start">
+            <h3 class="h6">CreaNova Academy</h3>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-decoration-none text-warning">About</a>
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-warning"
+                  >What We Offer</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-warning"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-warning"
+                  >Becoma a Partner</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start">
+            <p>Copyright &copy; 2025.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="icons">
+              <i class="bi bi-facebook me-2"></i>
+              <i class="bi bi-youtube me-2"></i>
+              <i class="bi bi-linkedin me-2"></i>
+              <i class="bi bi-twitter-x me-2"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--bootstrap cdn js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

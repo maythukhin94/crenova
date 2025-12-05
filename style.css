@@ -1,0 +1,17 @@
+* {
+  font-family: "PT Sans", "sans-serif";
+}
+/*navbar*/
+.bg-navbar {
+  background-color: #423e37;
+}
+.active {
+  font-weight: bold;
+  border-bottom: 2px solid #ffca2c;
+}
+.navbar-nav a:hover {
+  border-bottom: 2px solid #ffca2c;
+}
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+}
